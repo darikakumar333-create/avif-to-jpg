@@ -45,4 +45,4 @@ py -3.12 -m venv .venv
 
 For a collection archive, keep the original files alongside the exported set. They preserve the framing and camera metadata you may want later.
 
-Demo : www.kkjzg.com
+Demo : www.kkjzg.com <a href="https://www.kkjzg.com/">copy watches</a>
